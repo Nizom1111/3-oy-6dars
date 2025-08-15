@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style:none;
+    text-decoration:none;
+}
+
+.container{
+    max-width:90%;
+    margin: 0 auto;
+}
+
+
+
+
+.header{
+    padding: 30px;
+     background-color: antiquewhite;
+}
+
+.header-nav-header{
+    display: flex;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:20px;
+    padding-right:20px;
+
+}
+
+.header-nav-ul{
+    display: flex;
+    gap:20px;
+}
+
+.left h1{
+    width:447px;
+    font-size:64px;
+    font-weight: 700;
+}
+.left p {
+    width: 464px;
+    font-size: 16px;
+    margin-top: 47px;
+    margin-bottom: 47px;
+}
+
+.main-btn{
+    padding: 10px;
+    color:white;
+    background-color:#0A775F;
+    border-radius:100px;
+    border:1px solid #0A775F;
+}
+
+
+.all {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 216px;
+    background:antiquewhite;
+
+}
+.goat_main {
+    position: relative;
+}
+.goat {
+    position: absolute;
+    width: 159px;
+    height: 159px;
+    top: -55px;
+    left: -90px;
+    z-index:2;
+
+}
+
+.coffee {
+    position: relative;
+    width: 650px;
+height: 600px;
+top: 40px;
+
+
+}
+
+
+
+.h2-div{
+    font-size:50px;
+    font-weight:700;
+    margin-top:100px;
+    text-align:center;
+}
+
+.all2{
+    display: flex;
+    color:black;
+    justify-content: center;
+    align-items:center;
+}
+
+.right2 h3{
+    font-size:48px;
+    font-weight:500;
+}
+
+.right2 p{
+    font-size:22px;
+    font-weight:400;
+    width:454px;
+}
+
+.all3{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+
+.left3 h3{
+    font-size:48px;
+    font-weight:500;
+}
+
+.left3 p{
+    font-size:22px;
+    font-weight:400;
+    width:454px;
+}
+
+.all4{
+      display: flex;
+    justify-content: center;
+    align-items:center;
+}
+
+.right4 h3{
+    font-size:48px;
+    font-weight:500;
+}
+
+.right4 p{
+    font-size:22px;
+    font-weight:400;
+    width:454px;
+}
+
+.all5{
+        display: flex;
+    justify-content: center;
+    align-items:center;
+}
+
+.right5 img{
+    width:451px;
+    height:375px;
+}
+
+
+.left5 h3{
+    font-size:48px;
+    font-weight:500;
+}
+
+.left5 p{
+    font-size:22px;
+    font-weight:400;
+    width:454px;
+}
+
+footer{
+    background-color:antiquewhite;
+    display: flex;
+    justify-content:space-around;
+    align-items:center;
+    width:100%;
+    height:100px;
+}
+
+.ul2{
+    display: flex;
+    gap:20px;
+}
